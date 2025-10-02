@@ -1,5 +1,5 @@
 #!/bin/bash
-LAST_UPDATED="04/09/22"
+LAST_UPDATED="02/10/2025"
 VERSION=0.9
 
 
@@ -166,6 +166,7 @@ echo "go make a coffee"
 ln -s /usr/share/wordlists $WORDLISTDIR 2>/dev/null  >/dev/null
 cd $WORDLISTDIR
 
+
 # give a link to the metasploit ones here also /wordlists/metasploit
 ln -s /usr/share/metasploit-framework/data/wordlists/ metasploit
 
@@ -288,12 +289,30 @@ git clone https://github.com/chrislockard/api_wordlist
 echo "[+] leaky-paths"
 git clone https://github.com/ayoubfathi/leaky-paths
 
+
+echo "[+] kerberos_enum_userlists"
+git clone https://github.com/attackdebris/kerberos_enum_userlists
+
+
+echo "[+] GeoWordlists"
+git clone https://github.com/p0dalirius/GeoWordlists
+
+
+echo "[+] Penetration-List"
+git clone https://github.com/AlbusSec/Penetration-List/
+
+echo "[+] fuzzDicts"
+git clone https://github.com/TheKingOfDuck/fuzzDicts
+
+echo "[+] Wordlist-Hub"
+git clone https://github.com/bhavesh-pardhi/Wordlist-Hub
+
+
 cd $currentdir
 }
 
 function wordlist-tools-install {
 
-cd $TOOLSDIR
 
 echo "[+] PyDog"
 git clone https://github.com/maudits/PyDog
